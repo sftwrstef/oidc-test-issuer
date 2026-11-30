@@ -1,0 +1,14 @@
+{
+  "issuer": "https://sftwrstef.github.io/oidc-test-issuer",
+  "jwks_uri": "https://sftwrstef.github.io/oidc-test-issuer/jwks.json",
+  "authorization_endpoint": "https://sftwrstef.github.io/oidc-test-issuer/authorize",
+  "response_types_supported": [
+    "id_token"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ]
+}
